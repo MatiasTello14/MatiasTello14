@@ -1,6 +1,6 @@
 # Matías Tello
 
-### Desarrollador Java Full Stack
+### Java Full Stack Developer
 
 Analista de Sistemas recibido en el Instituto ORT, con foco en desarrollo backend en Java y Spring Boot. En mi proyecto final trabajamos en equipo sobre una plataforma de screening de listas internacionales de sanciones para un cliente real: la pusimos en marcha, le sumamos un frontend en React y búsqueda híbrida léxica + vectorial con IA. También tengo proyectos personales y académicos con React, React Native y Node.js.
 
